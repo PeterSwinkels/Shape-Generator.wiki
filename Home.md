@@ -1,0 +1,1 @@
+The Figures programs (vb6 and vb.net) draw shapes using the same method as Shape Generator.
